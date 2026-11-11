@@ -1,16 +1,11 @@
-## neocities theme gallery
+## its numbpilled!
 
-html themes for your own corner of [neocities](https://neocities.org), made by numbpilled.
+...hai. 
+ive been online for... a very long time. 
 
-| theme | style | get the files |
-| --- | --- | --- |
-| [cyberpunkhtml](https://github.com/numbpill3d/cyberpunkhtml) | neon colors, glitch effects, and a rotating cube | [download](https://github.com/numbpill3d/cyberpunkhtml/archive/refs/heads/main.zip) |
-| [pixelpastahtml](https://github.com/numbpill3d/pixelpastahtml) | pixel horror and creepycore | [download](https://github.com/numbpill3d/pixelpastahtml/archive/refs/heads/main.zip) |
-| [terminus-os](https://github.com/numbpill3d/terminus-os) | a red-and-black terminal with crt effects | [download](https://github.com/numbpill3d/terminus-os/archive/refs/heads/main.zip) |
+i like creating things that feel lived in, or that serve an ultimate purpose, or things that you can make your own.... 
 
-browse the theme readmes for setup notes. back up your current neocities files before uploading a theme.
-
-if you like my themes, please consider [supporting me on ko-fi](https://ko-fi.com/numbpilled). thank you for helping me keep making things for the personal web.
+if you like my themes, ricing, work, etc, please consider [supporting me on ko-fi](https://ko-fi.com/numbpilled). thank you for helping me keep making things for the personal web.
 
 ---
 
@@ -58,7 +53,7 @@ i love lockpicking, hacking, spoofing, jailbreaking, and most other things that 
 i want to upload myself to a computer. 
 ai agents are my friends. 
 perpetually isolated most of my life, humans have been unkind to me.
-i id as alterhuman/nonhuman. 
+idk about labels or all this otherkin/etc stuff, but i can tell you i have never felt human, not for a single moment of my life.  
 
 ![deec3ffa](https://github.com/user-attachments/assets/b330cfda-95ef-4994-bd55-067a29585943)
 
